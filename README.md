@@ -8,10 +8,10 @@ Los usuarios pueden arrastrar 3 elementos (cámara de video, peluche, cámara de
 
 ## 🛠️ Tecnologías
 
-- **React 18** + **TypeScript**
-- **Vite** - Build tool
+- **React 19** + **TypeScript**
+- **Vite 7** - Build tool
 - **@dnd-kit** - Librería de drag & drop
-- **Tailwind CSS** - Estilos
+- **Tailwind CSS 4** - Estilos
 
 ## 📦 Instalación
 
